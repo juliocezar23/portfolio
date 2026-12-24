@@ -1,0 +1,27 @@
+# Júlio Cézar
+
+> Desenvolvedor web full stack em Rio Branco, Acre, Brasil. Cria sites e sistemas web com PHP, JavaScript, MySQL e WordPress, e automatiza processos com inteligência artificial. Fundador e desenvolvedor da DevsPage.
+
+Site: https://juliocezardev.com.br/
+
+## Quem é
+- Desenvolvedor web full stack: do layout à regra de negócio.
+- Na estrada desde 2014: varejo, suporte de TI na Junta Comercial do Acre (2019 a 2021) e infraestrutura de TI de uma distribuidora (2022 a 2024).
+- Em maio de 2026 fundou a DevsPage, estúdio de software de Rio Branco.
+- Formação: Tecnólogo em Análise e Desenvolvimento de Sistemas (Centro Universitário U:VERSE, 2020) e Técnico em Informática (Fundação Bradesco, 2011).
+- Idiomas: português nativo, inglês intermediário.
+
+## Projetos
+- [DevsPage](https://devspage.com.br): estúdio que ele fundou. Sites, sistemas sob medida e agentes de IA no WhatsApp, com o código entregue ao cliente.
+- [Faiskô](https://faisko.com.br): app de Rio Branco para achar e chamar profissionais e comparar orçamentos, criado na DevsPage com um sócio.
+
+## Habilidades
+- Web: PHP, JavaScript, HTML e CSS, WordPress, orientação a objetos.
+- Dados e IA: MySQL, inteligência artificial, prompt engineering, automação de processos, Power BI.
+- Infra: redes de computadores, manutenção de hardware, topologia de redes.
+
+## Contato
+- Disponível para projetos de desenvolvimento web, suporte e infraestrutura de TI, em Rio Branco ou remoto.
+- GitHub: https://github.com/juliocezar23
+- Instagram: https://www.instagram.com/jucezarr_/
+- Página de contato: https://juliocezardev.com.br/#contato
