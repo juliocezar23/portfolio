@@ -1,6 +1,6 @@
 # Júlio Cézar
 
-> Desenvolvedor web full stack em Rio Branco, Acre, Brasil. Cria sites e sistemas web com PHP, JavaScript, MySQL e WordPress, e automatiza processos com inteligência artificial. Sócio-fundador e desenvolvedor da DevsPage.
+> Desenvolvedor web full stack em Rio Branco, Acre, Brasil. Cria sites e sistemas web com PHP, JavaScript, MySQL e WordPress, e automatiza processos com inteligência artificial. Cofundador e desenvolvedor da DevsPage.
 
 Site: https://juliocezardev.com.br/
 
