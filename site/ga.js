@@ -2,7 +2,7 @@
    Só liga com um ID de medição real e só no domínio juliocezardev.com.br.
    Sem anúncios, sem sinais do Google e sem personalização: só a contagem de visitas. */
 (function () {
-  var ID = 'G-XXXXXXXXXX';
+  var ID = 'G-9R58H4EQX8';
   if (!/^G-[A-Z0-9]{6,}$/.test(ID) || ID === 'G-XXXXXXXXXX') return;
   if (!/(^|\.)juliocezardev\.com\.br$/.test(location.hostname)) return;
   window.dataLayer = window.dataLayer || [];
