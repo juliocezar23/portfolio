@@ -1,0 +1,30 @@
+# Portfólio do Júlio Cezar, isolado dos outros serviços da VPS.
+# - projeto e container com nome próprio (portfolio-julio)
+# - nenhum volume e nenhuma pasta da VPS montada: o site vai dentro da imagem
+# - nenhuma porta aberta no servidor: só o Caddy (rede "proxy", que já existe) chega nele
+# - sistema de arquivos só leitura, sem privilégios extras, com limite de memória e CPU
+name: portfolio-julio
+
+services:
+  portfolio:
+    build: .
+    image: portfolio-julio:1
+    container_name: portfolio-julio
+    restart: unless-stopped
+    read_only: true
+    tmpfs:
+      - /tmp
+      - /var/cache/nginx
+      - /var/run
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    mem_limit: 64m
+    cpus: 0.25
+    networks:
+      - proxy
+
+networks:
+  proxy:
+    external: true
