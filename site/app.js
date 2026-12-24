@@ -1,4 +1,4 @@
-/* Portfólio do Júlio Cezar: o traço da abertura, a trilha do avião de papel
+/* Portfólio do Júlio Cézar: o traço da abertura, a trilha do avião de papel
    e as setas do quadro-negro. Tudo funciona sem este script; ele só dá movimento. */
 {
   const calmo = matchMedia('(prefers-reduced-motion: reduce)').matches;
