@@ -1,4 +1,4 @@
-# Portfólio do Júlio Cezar, isolado dos outros serviços da VPS.
+# Portfólio do Júlio Cézar, isolado dos outros serviços da VPS.
 # - projeto e container com nome próprio (portfolio-julio)
 # - nenhum volume e nenhuma pasta da VPS montada: o site vai dentro da imagem
 # - nenhuma porta aberta no servidor: só o Caddy (rede "proxy", que já existe) chega nele
